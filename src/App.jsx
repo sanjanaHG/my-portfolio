@@ -14,7 +14,6 @@ import {
   Mail,
   MapPin,
   Menu,
-  Phone,
   Play,
   Terminal,
   Trophy,
@@ -26,7 +25,6 @@ const sanjanaData = {
   tagline: "Artificial Intelligence and Data Science student skilled in Python, C++, Deep Learning, Cloud, and Software Systems.",
   location: "Bengaluru, Karnataka, India",
   contact: "sanjuhg2004@gmail.com",
-  phone: "+91-8618691410",
   linkedin: "https://www.linkedin.com/in/sanjana-h-g-8b4790321/",
   summary: "Artificial Intelligence and Data Science student with 4 years of education, skilled in programming languages like Python, C++, and C, and experienced in web development, language translation, and virtual server provisioning. Collaborative problem-solver with a broad technical background, eager to apply skills to solve complex challenges. Achieved a CGPA of 8.6/10 in B.E. in Artificial Intelligence & Data Science.",
   stats: [
@@ -797,10 +795,6 @@ export default function App() {
               <div className="bg-black border border-zinc-800 rounded-xl px-4 py-4 text-white flex justify-between items-center">
                 <span className="text-zinc-500 text-sm">Email</span>
                 <span className="font-mono text-sm text-teal-300">{sanjanaData.contact}</span>
-              </div>
-              <div className="bg-black border border-zinc-800 rounded-xl px-4 py-4 text-white flex justify-between items-center">
-                <span className="text-zinc-500 text-sm">Phone</span>
-                <span className="font-mono text-sm text-teal-300">{sanjanaData.phone}</span>
               </div>
               <div className="bg-black border border-zinc-800 rounded-xl px-4 py-4 text-white flex justify-between items-center">
                 <span className="text-zinc-500 text-sm">Location</span>
